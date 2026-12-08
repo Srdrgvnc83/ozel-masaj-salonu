@@ -54,7 +54,7 @@ a{color:inherit}
 .ghost{border:1.5px solid #8fb0a5;color:#f3ede3}
 .ghost:hover{background:var(--euc2)}
 .scene{display:block;width:100%;height:auto;max-height:480px}
-.flame{transform-origin:432px 214px;animation:fl 2.6s ease-in-out infinite}
+.flame{transform-origin:532px 322px;animation:fl 2.6s ease-in-out infinite}
 @keyframes fl{50%{transform:scale(.9,1.08)}}
 @media(max-width:760px){.hero .wrap{grid-template-columns:minmax(0,1fr)}.hero .txt{padding-bottom:0}.scene{max-height:300px}.cta{order:3}}
 
@@ -117,45 +117,74 @@ a{color:inherit}
 <a class="btn ghost" href="tel:+905362733538">Hemen ara</a>
 </div>
 </div>
-<svg class="scene" viewBox="0 0 600 470" role="img" aria-label="Üst üste dizilmiş sıcak taşlar, okaliptüs dalı ve yanan mum">
+<svg class="scene" viewBox="0 0 600 470" role="img" aria-label="Masaj masasında yüzüstü uzanan bir müşterinin sırtına masaj yapan terapist, yanında yanan bir mum">
 <defs>
 <radialGradient id="glow" cx="50%" cy="55%" r="50%"><stop offset="0" stop-color="#3f7466"/><stop offset="1" stop-color="#21423a"/></radialGradient>
-<linearGradient id="st" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5b5f5c"/><stop offset="1" stop-color="#2a2d2c"/></linearGradient>
-<linearGradient id="tray" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#c79f6e"/><stop offset="1" stop-color="#9a764c"/></linearGradient>
+<linearGradient id="wood" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#c79f6e"/><stop offset="1" stop-color="#9a764c"/></linearGradient>
 <linearGradient id="wax" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#f4ead8"/><stop offset="1" stop-color="#d8c8ab"/></linearGradient>
+<linearGradient id="back" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e2b28b"/><stop offset="1" stop-color="#c9946c"/></linearGradient>
 <path id="leaf" d="M0 0 C10 -14 30 -14 38 0 C30 14 10 14 0 0Z"/>
 </defs>
-<circle cx="300" cy="250" r="230" fill="url(#glow)"/>
-<ellipse cx="300" cy="448" rx="260" ry="14" fill="#173129"/>
-<rect x="70" y="400" width="460" height="44" rx="10" fill="url(#tray)"/>
-<rect x="70" y="400" width="460" height="8" rx="4" fill="#dcb98a"/>
-<ellipse cx="270" cy="400" rx="150" ry="10" fill="#7d5e3b" opacity=".6"/>
+<circle cx="300" cy="240" r="230" fill="url(#glow)"/>
+<ellipse cx="300" cy="448" rx="270" ry="14" fill="#173129"/>
+
+<!-- terapist (masanın arkasında) -->
 <g>
-<ellipse cx="260" cy="368" rx="128" ry="38" fill="url(#st)"/><ellipse cx="236" cy="352" rx="70" ry="10" fill="#7e8481" opacity=".55"/>
-<ellipse cx="252" cy="318" rx="104" ry="32" fill="url(#st)"/><ellipse cx="232" cy="304" rx="56" ry="8" fill="#808683" opacity=".5"/>
-<ellipse cx="262" cy="274" rx="82" ry="27" fill="url(#st)"/><ellipse cx="246" cy="262" rx="44" ry="7" fill="#868c89" opacity=".55"/>
-<ellipse cx="254" cy="236" rx="60" ry="21" fill="url(#st)"/><ellipse cx="242" cy="226" rx="30" ry="5" fill="#8d9390" opacity=".6"/>
+<path d="M246 204 Q290 184 334 204 L346 330 L234 330 Z" fill="#f3ede3"/>
+<path d="M276 192 L290 214 L304 192" fill="none" stroke="#cfc3ae" stroke-width="3" stroke-linejoin="round"/>
+<rect x="282" y="168" width="16" height="22" rx="6" fill="#c48a62"/>
+<circle cx="290" cy="150" r="25" fill="#c48a62"/>
+<path d="M265 152 Q262 120 290 118 Q318 120 315 152 Q312 136 290 134 Q268 136 265 152Z" fill="#2a1d15"/>
+<circle cx="292" cy="113" r="12" fill="#2a1d15"/>
+<path d="M276 158 Q281 162 286 158 M294 158 Q299 162 304 158" fill="none" stroke="#7a4f33" stroke-width="2" stroke-linecap="round"/>
+<path d="M254 208 L244 236" stroke="#f3ede3" stroke-width="20" stroke-linecap="round"/>
+<path d="M326 208 L336 236" stroke="#f3ede3" stroke-width="20" stroke-linecap="round"/>
+<path d="M244 234 Q236 262 262 280" fill="none" stroke="#c48a62" stroke-width="13" stroke-linecap="round"/>
+<path d="M336 234 Q344 262 318 280" fill="none" stroke="#c48a62" stroke-width="13" stroke-linecap="round"/>
 </g>
-<g fill="none" stroke="#cfe0d8" stroke-width="3" stroke-linecap="round" opacity=".5">
-<path d="M236 196c-14-18 14-30 0-50s12-32 2-48"/><path d="M272 190c-12-16 12-28 0-46"/>
+
+<!-- masa -->
+<rect x="118" y="342" width="12" height="96" rx="4" fill="#9a764c"/>
+<rect x="452" y="342" width="12" height="96" rx="4" fill="#9a764c"/>
+<rect x="124" y="402" width="334" height="8" rx="4" fill="#8a6a43"/>
+<rect x="92" y="326" width="398" height="20" rx="8" fill="url(#wood)"/>
+<rect x="92" y="318" width="398" height="12" rx="6" fill="#efe4d0"/>
+<rect x="96" y="306" width="52" height="16" rx="8" fill="#f8f1e4"/>
+
+<!-- müşteri (yüzüstü) -->
+<circle cx="126" cy="296" r="22" fill="#d9a77f"/>
+<path d="M104 296 Q104 270 128 272 Q150 274 148 292 Q136 282 120 286 Q108 290 104 296Z" fill="#3a2a1f"/>
+<path d="M146 296 Q160 270 214 272 L410 280 Q448 284 452 306 L452 320 L146 320 Z" fill="url(#back)"/>
+<path d="M200 286 Q260 280 320 286" fill="none" stroke="#b9845e" stroke-width="2" opacity=".6"/>
+<path d="M296 280 L432 282 Q468 288 468 310 L468 322 L292 322 Q300 300 296 280Z" fill="#f3ede3"/>
+<path d="M330 290 Q380 286 440 292 M340 304 Q390 300 452 306" fill="none" stroke="#d8ccb9" stroke-width="2"/>
+<ellipse cx="476" cy="308" rx="10" ry="8" fill="#d9a77f"/>
+<rect x="160" y="308" width="118" height="13" rx="6.5" fill="#c9946c"/>
+
+<!-- terapistin elleri müşterinin sırtında -->
+<ellipse cx="262" cy="281" rx="15" ry="7" fill="#c48a62"/>
+<ellipse cx="318" cy="281" rx="15" ry="7" fill="#c48a62"/>
+<g fill="none" stroke="#f6dc9a" stroke-width="2" stroke-linecap="round" opacity=".55">
+<path d="M246 268 q6 -8 12 0"/><path d="M322 266 q6 -8 12 0"/>
 </g>
+
+<!-- mum ve sehpa -->
+<rect x="500" y="378" width="64" height="8" rx="4" fill="#9a764c"/>
+<rect x="506" y="386" width="6" height="52" fill="#8a6a43"/><rect x="552" y="386" width="6" height="52" fill="#8a6a43"/>
+<rect x="518" y="334" width="28" height="44" rx="5" fill="url(#wax)"/>
+<ellipse cx="532" cy="334" rx="14" ry="4" fill="#fbf4e6"/>
+<line x1="532" y1="334" x2="532" y2="326" stroke="#3a2f22" stroke-width="2"/>
+<circle cx="532" cy="314" r="24" fill="#d9a441" opacity=".18"/>
+<path class="flame" d="M532 298 C540 308 539 322 532 326 C525 322 524 308 532 298Z" fill="#f2c25a"/>
+
+<!-- okaliptüs -->
 <g>
-<path d="M120 420 C170 380 220 380 300 395" fill="none" stroke="#5d7f5a" stroke-width="4" stroke-linecap="round"/>
+<path d="M40 438 C52 404 60 380 74 350" fill="none" stroke="#5d7f5a" stroke-width="4" stroke-linecap="round"/>
 <g fill="#8fb39a">
-<use href="#leaf" transform="translate(132 409) rotate(-120)"/><use href="#leaf" transform="translate(150 398) rotate(-60)"/>
-<use href="#leaf" transform="translate(178 389) rotate(-130)"/><use href="#leaf" transform="translate(200 386) rotate(-50)"/>
-<use href="#leaf" transform="translate(228 386) rotate(-125)"/><use href="#leaf" transform="translate(252 388) rotate(-45)"/>
-<use href="#leaf" transform="translate(278 392) rotate(-110)"/>
+<use href="#leaf" transform="translate(50 414) rotate(-150)"/><use href="#leaf" transform="translate(56 398) rotate(-30)"/>
+<use href="#leaf" transform="translate(63 380) rotate(-145)"/><use href="#leaf" transform="translate(68 366) rotate(-40)"/>
 </g>
-<g fill="#b3cfbc" opacity=".7"><use href="#leaf" transform="translate(150 398) rotate(-60) scale(.5)"/><use href="#leaf" transform="translate(200 386) rotate(-50) scale(.5)"/></g>
 </g>
-<ellipse cx="432" cy="402" rx="46" ry="8" fill="#7d5e3b" opacity=".6"/>
-<rect x="396" y="262" width="72" height="140" rx="8" fill="url(#wax)"/>
-<ellipse cx="432" cy="262" rx="36" ry="8" fill="#fbf4e6"/>
-<line x1="432" y1="262" x2="432" y2="246" stroke="#3a2f22" stroke-width="3"/>
-<circle cx="432" cy="226" r="42" fill="#d9a441" opacity=".18"/>
-<path class="flame" d="M432 196 C446 214 444 238 432 244 C420 238 418 214 432 196Z" fill="#f2c25a"/>
-<path d="M432 214 C438 224 437 236 432 240 C427 236 426 224 432 214Z" fill="#fff3cf"/>
 </svg>
 </div></header>
 
