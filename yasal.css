@@ -1,0 +1,20 @@
+:root{color-scheme:light dark;--bg:light-dark(#f6f1e9,#121a17);--ink:light-dark(#1d2622,#ece6dc);--soft:light-dark(#5b665f,#a9b2ab);--line:light-dark(#d8ccb9,#2c3833);--euc:#21423a;--gold:#d9a441;--link:light-dark(#2e5a4f,#8fb39a)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.7 Figtree,system-ui,sans-serif}
+.wrap{max-width:760px;margin:0 auto;padding:0 max(5vw,16px)}
+header,footer{background:var(--euc);color:#f3ede3}
+header .wrap{display:flex;justify-content:space-between;align-items:center;gap:16px;min-height:60px}
+header a{color:#f3ede3;text-decoration:none}
+.logo{font-family:Marcellus,Georgia,serif;font-size:21px}
+main{padding:40px 0 56px}
+h1,h2{font-family:Marcellus,Georgia,serif;font-weight:400;line-height:1.15;text-wrap:balance}
+h1{font-size:clamp(30px,5vw,40px);margin:0 0 6px}
+h2{font-size:23px;margin:34px 0 8px;padding-top:14px;border-top:1px solid var(--line)}
+.tarih{color:var(--soft);font-size:14px;margin:0 0 24px}
+main a{color:var(--link)}
+ul{padding-left:22px}
+li{margin:4px 0}
+.alt{margin-top:36px;font-weight:700}
+footer{padding:24px 0;font-size:14px;color:#d6dfd8}
+footer a{color:#f3ede3}
+a:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
