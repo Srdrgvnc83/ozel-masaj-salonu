@@ -61,13 +61,13 @@
       '.cerez button{min-height:46px;border:0;border-radius:999px;background:#21423a;color:#f3ede3;font:700 15px Figtree,system-ui,sans-serif;cursor:pointer}' +
       '.cerez button:focus-visible,.cerez-ac:focus-visible{outline:3px solid #d9a441;outline-offset:3px}' +
       '.cerez-ac{background:none;border:0;padding:0;font:inherit;color:inherit;text-decoration:underline;cursor:pointer}' +
-      '@media(max-width:760px){.cerez{bottom:80px}}'; // WhatsApp düğmesi açıkta kalsın
+      '@media(max-width:760px){.cerez{bottom:76px;padding:12px 14px;font-size:13px}.cerez p{margin-bottom:10px}.cerez button{min-height:44px}}'; // randevu düğmeleri açıkta kalsın
     document.head.appendChild(st);
     bant = document.createElement('section');
     bant.className = 'cerez';
     bant.hidden = true;
     bant.setAttribute('aria-label', 'Çerez tercihi');
-    bant.innerHTML = '<p>Reklamlarımızın işe yarayıp yaramadığını görmek için Google ölçüm çerezi kullanmak istiyoruz. Reddederseniz site aynı şekilde çalışır. <a href="gizlilik.html#cerezler">Ayrıntılar</a></p><div><button type="button">Reddet</button><button type="button">Kabul et</button></div>';
+    bant.innerHTML = '<p>Reklamlarımızı ölçmek için Google çerezi kullanmak istiyoruz. Reddederseniz site aynı şekilde çalışır. <a href="gizlilik.html#cerezler">Ayrıntılar</a></p><div><button type="button">Reddet</button><button type="button">Kabul et</button></div>';
     var d = bant.querySelectorAll('button');
     d[0].onclick = function () { sec('ret'); };
     d[1].onclick = function () { sec('kabul'); };
